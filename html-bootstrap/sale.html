@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap 5.3 + CSS riêng của shop -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Hoàng Bảo Shop - E-Commerce</title>
+  </head>
+  <body>
+    <!-- TRANG SALE -->
+    <div id="root">
+      <div class="d-flex flex-column min-vh-100 bg-black">
+        <!-- Header / Navbar (render bởi assets/js/layout.js) -->
+        <header id="site-header"></header>
+        <!-- Giỏ hàng trượt bên phải -->
+        <div id="cart-panel-root"></div>
+
+        <main class="flex-grow-1">
+          <main class="hb-bg-rose-50 hb-text-slate-800 min-vh-100 position-relative hb-selection-bg-pink-500 hb-selection-text-white hb-font-sans">
+            <!-- 1. THANH ĐẾM NGƯỢC -->
+            <aside aria-label="Thanh đếm ngược khuyến mãi" class="position-sticky hb-top-58px hb-sm-top-68px hb-lg-top-74px hb-z-40 hb-bg-gradient-to-r hb-from-pink-500 hb-via-rose-400 hb-to-pink-500 text-white hb-shadow-md hb-py-2 hb-px-3 hb-sm-px-6 hb-backdrop-blur-md hb-border-b hb-border-pink-300-50">
+              <div class="hb-container mx-auto d-flex flex-wrap align-items-center justify-content-between gap-2 hb-text-xs hb-sm-text-sm">
+                <div class="d-flex align-items-center gap-2 hb-font-bold hb-tracking-wide">
+                  <span class="d-flex hb-h-2_5 hb-w-2_5 position-relative">
+                    <span class="hb-animate-ping position-absolute d-inline-flex h-100 w-100 rounded-pill hb-bg-white hb-opacity-75"></span>
+                    <span class="position-relative d-inline-flex rounded-pill hb-h-2_5 hb-w-2_5 hb-bg-yellow-300"></span>
+                  </span>
+                  <span class="text-white text-uppercase d-flex align-items-center hb-gap-1_5 hb-font-extrabold hb-text-11px hb-sm-text-sm hb-drop-shadow-sm">
+                    <i data-icon="Flame" data-size="16" class="hb-text-yellow-300 hb-animate-bounce flex-shrink-0"></i>ĐẠI TIỆC MEGA SALE - KẾT THÚC SAU:</span>
+                </div>
+                <div class="d-flex align-items-center hb-gap-1_5 hb-sm-gap-2 hb-font-mono">
+                  <div class="hb-bg-white-20 hb-backdrop-blur-sm px-2 py-1 hb-rounded-md hb-border hb-border-white-40 text-center hb-min-w-36px hb-sm-min-w-42px hb-shadow-sm">
+                    <span id="sale-days" class="hb-font-extrabold hb-text-sm hb-sm-text-base text-white">03</span>
+                    <span class="d-block hb-text-9px text-uppercase hb-tracking-wider hb-text-pink-100 hb-font-sans">Ngày</span>
+                  </div>
+                  <span class="hb-font-black text-white hb-text-sm">:</span>
+                  <div class="hb-bg-white-20 hb-backdrop-blur-sm px-2 py-1 hb-rounded-md hb-border hb-border-white-40 text-center hb-min-w-36px hb-sm-min-w-42px hb-shadow-sm">
+                    <span id="sale-hours" class="hb-font-extrabold hb-text-sm hb-sm-text-base text-white">14</span>
+                    <span class="d-block hb-text-9px text-uppercase hb-tracking-wider hb-text-pink-100 hb-font-sans">Giờ</span>
+                  </div>
+                  <span class="hb-font-black text-white hb-text-sm">:</span>
+                  <div class="hb-bg-white-20 hb-backdrop-blur-sm px-2 py-1 hb-rounded-md hb-border hb-border-white-40 text-center hb-min-w-36px hb-sm-min-w-42px hb-shadow-sm">
+                    <span id="sale-minutes" class="hb-font-extrabold hb-text-sm hb-sm-text-base text-white">45</span>
+                    <span class="d-block hb-text-9px text-uppercase hb-tracking-wider hb-text-pink-100 hb-font-sans">Phút</span>
+                  </div>
+                  <span class="hb-font-black text-white hb-text-sm">:</span>
+                  <div class="hb-bg-white-20 hb-backdrop-blur-sm px-2 py-1 hb-rounded-md hb-border hb-border-white-40 text-center hb-min-w-36px hb-sm-min-w-42px hb-shadow-sm">
+                    <span id="sale-seconds" class="hb-font-extrabold hb-text-sm hb-sm-text-base hb-text-yellow-300 hb-animate-pulse">20</span>
+                    <span class="d-block hb-text-9px text-uppercase hb-tracking-wider hb-text-pink-100 hb-font-sans">Giây</span>
+                  </div>
+                  <button data-scroll="flash-sale" class="hb-hidden hb-md-inline-flex align-items-center gap-1 hb-ml-3 hb-px-4 hb-py-1_5 hb-bg-yellow-300 hb-hover-bg-yellow-400 hb-text-pink-900 hb-font-extrabold hb-text-xs text-uppercase hb-tracking-wider rounded-pill hb-transition-transform hb-active-scale-95 hb-shadow-md">
+                    <i data-icon="Zap" data-size="13" data-fill="currentColor"></i> Săn Ngay</button>
+                </div>
+              </div>
+            </aside>
+            <!-- 2. HERO BANNER VIDEO -->
+            <section class="position-relative hb-min-h-72vh hb-md-min-h-82vh d-flex align-items-center justify-content-center overflow-hidden">
+              <video autoplay loop muted playsinline class="position-absolute hb-inset-0 w-100 h-100 object-fit-cover hb-scale-105 hb-filter hb-blur-1px" poster="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1600&amp;q=80&amp;auto=format&amp;fit=crop">
+                <source src="assets/video/bannerSale.mp4" type="video/mp4">
+              </video>
+              <div class="position-absolute hb-inset-0 hb-bg-gradient-to-b hb-from-rose-950-70 hb-via-pink-900-50 hb-to-rose-50"></div>
+              <div class="position-absolute hb-inset-0 hb-bg-radial-gradient-circle_at_center-rgba-244-114-182-0_3-_0-transparent_70"></div>
+              <div class="position-relative hb-z-10 hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8 text-center hb-max-w-5xl hb-py-14">
+                <nav aria-label="Breadcrumb" class="hb-text-xs hb-text-gray-500 hb-mb-4 d-flex align-items-center hb-gap-1_5 flex-wrap justify-content-center hb-text-pink-100 hb-mb-6 hb-drop-shadow-md">
+                  <div class="d-flex align-items-center hb-gap-1_5">
+                    <a class="hb-hover-text-rose-600 hb-transition-colors" href="index.html">Trang chủ</a>
+                    <span class="hb-text-gray-300 user-select-none">/</span>
+                  </div>
+                  <div class="d-flex align-items-center hb-gap-1_5">
+                    <span class="hb-text-gray-800 fw-medium text-truncate hb-max-w-200px hb-sm-max-w-xs hb-md-max-w-md">Săn Sale Khủng</span>
+                  </div>
+                </nav>
+                <div class="d-inline-flex align-items-center gap-2 hb-px-5 hb-py-1_5 rounded-pill hb-bg-pink-500-30 hb-border hb-border-pink-300-50 text-white hb-text-xs hb-sm-text-sm hb-font-bold text-uppercase hb-tracking-2px hb-sm-tracking-3px hb-mb-5 hb-backdrop-blur-md hb-animate-pulse hb-shadow-0_0_15px_rgba-236-72-153-0_5"> SIÊU ĐẠI HỘI LÀM ĐẸP CHÍNH HÃNG 2026</div>
+                <h1 class="hb-text-4xl hb-sm-text-6xl hb-md-text-7xl hb-lg-text-8xl hb-font-black text-uppercase hb-tracking-tight text-white hb-leading-none hb-mb-4 hb-drop-shadow-0_4px_15px_rgba-190-24-93-0_6">MEGA BEAUTY <br class="hb-hidden hb-sm-inline">
+                  <span class="hb-bg-gradient-to-r hb-from-pink-300 hb-via-white hb-to-pink-200 hb-bg-clip-text hb-text-transparent hb-drop-shadow-lg">SALE UP TO 70%</span>
+                </h1>
+                <p class="hb-text-sm hb-sm-text-lg hb-md-text-xl hb-text-pink-50 hb-max-w-2xl hb-mx-auto hb-font-medium hb-leading-relaxed hb-mb-8 hb-sm-mb-10 hb-text-balance hb-drop-shadow-md">Cơn lốc giảm giá nghìn deal sốc cho toàn bộ mỹ phẩm nhập khẩu, serum dưỡng da và các dòng cấp ẩm độc quyền. Cơ hội duy nhất chỉ trong đợt Sale này!</p>
+                <div class="d-flex hb-flex-col hb-sm-flex-row align-items-center justify-content-center gap-3">
+                  <button data-scroll="flash-sale" class="hb-w-full hb-sm-w-auto hb-px-8 hb-py-4 hb-bg-gradient-to-r hb-from-pink-500 hb-to-rose-500 hb-hover-from-pink-400 hb-hover-to-rose-400 text-white hb-font-extrabold hb-text-base hb-sm-text-lg text-uppercase hb-tracking-wider rounded-pill hb-shadow-0_0_25px_rgba-236-72-153-0_6 hb-hover-shadow-0_0_40px_rgba-236-72-153-0_8 hb-hover-scale-105 hb-active-scale-95 hb-transition-all hb-duration-300 d-flex align-items-center justify-content-center hb-gap-2_5 hb-group hb-cursor-pointer hb-border hb-border-pink-400">
+                    <i data-icon="Flame" data-size="22" class="hb-animate-bounce hb-text-yellow-300"></i>
+                    <span>SĂN SALE NGAY</span>
+                    <i data-icon="ArrowDown" data-size="18" class="hb-group-hover-translate-y-1 hb-transition-transform"></i>
+                  </button>
+                  <button data-scroll="vouchers-zone" class="hb-w-full hb-sm-w-auto hb-px-7 hb-py-4 hb-bg-white-20 hb-hover-bg-white-30 text-white hb-font-bold hb-text-sm hb-sm-text-base text-uppercase hb-tracking-wider rounded-pill hb-border hb-border-pink-200-50 hb-backdrop-blur-md hb-transition-all d-flex align-items-center justify-content-center gap-2 hb-shadow-lg">
+                    <i data-icon="Ticket" data-size="18"></i>
+                    <span>Lấy Voucher 100K</span>
+                  </button>
+                </div>
+                <div class="hb-mt-12 hb-pt-8 hb-border-t hb-border-pink-300-30 d-grid hb-grid-cols-2 hb-md-grid-cols-4 gap-3 hb-text-xs hb-sm-text-sm hb-text-pink-900 hb-font-semibold hb-max-w-4xl hb-mx-auto">
+                  <div class="d-flex align-items-center justify-content-center gap-2">
+                    <i data-icon="ShieldCheck" data-size="18" class="hb-text-pink-600 flex-shrink-0"></i>
+                    <span>100% Chính Hãng</span>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-center gap-2">
+                    <i data-icon="Truck" data-size="18" class="hb-text-pink-600 flex-shrink-0"></i>
+                    <span>Freeship Từ 199K</span>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-center gap-2">
+                    <i data-icon="RotateCcw" data-size="18" class="hb-text-pink-600 flex-shrink-0"></i>
+                    <span>Đổi Trả 7 Ngày</span>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-center gap-2">
+                    <i data-icon="Gift" data-size="18" class="hb-text-pink-600 flex-shrink-0"></i>
+                    <span>Quà Tặng Mọi Đơn</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <!-- 3. KHO VOUCHER -->
+            <section id="vouchers-zone" class="hb-py-14 hb-sm-py-20 hb-bg-white hb-border-y hb-border-pink-100 position-relative overflow-hidden">
+              <div class="position-absolute top-0 start-0 hb-w-64 hb-h-64 hb-bg-pink-100 rounded-pill hb-mix-blend-multiply hb-filter hb-blur-3xl opacity-50 hb--translate-x-1-2 hb--translate-y-1-2"></div>
+              <div class="position-absolute bottom-0 end-0 hb-w-80 hb-h-80 hb-bg-rose-100 rounded-pill hb-mix-blend-multiply hb-filter hb-blur-3xl opacity-50 hb-translate-x-1-2 hb-translate-y-1-2"></div>
+              <div class="hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8 hb-max-w-7xl position-relative hb-z-10">
+                <div class="text-center hb-mb-10 hb-sm-mb-14">
+                  <div class="d-inline-flex align-items-center gap-2 hb-text-pink-500 hb-font-extrabold text-uppercase hb-text-xs hb-tracking-widest hb-mb-2 hb-bg-pink-50 hb-px-4 hb-py-1_5 rounded-pill hb-border hb-border-pink-200">
+                    <i data-icon="Ticket" data-size="15"></i> KHO VOUCHER ĐỘC QUYỀN</div>
+                  <h2 class="hb-text-2xl hb-sm-text-4xl hb-font-black hb-text-rose-950 text-uppercase hb-tracking-tight">Lưu Mã Giảm Giá Liền Tay</h2>
+                  <p class="hb-text-slate-500 hb-text-xs hb-sm-text-sm hb-mt-3 hb-max-w-lg hb-mx-auto fw-medium">Thu thập tất cả mã giảm giá bên dưới trước khi thanh toán để được áp dụng ưu đãi tối đa. Số lượng có hạn!</p>
+                </div>
+                <!-- Danh sách voucher (render bởi sale.js) -->
+                <div id="voucher-grid" class="d-grid hb-grid-cols-1 hb-sm-grid-cols-2 hb-lg-grid-cols-4 hb-gap-5"></div>
+              </div>
+            </section>
+            <!-- 4. DEAL TÂM ĐIỂM -->
+            <section id="flash-sale" class="hb-py-16 hb-sm-py-24 hb-bg-rose-50">
+              <div class="hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8 hb-max-w-7xl">
+                <div class="d-flex hb-flex-col hb-md-flex-row hb-md-items-end justify-content-between hb-mb-10 hb-sm-mb-12 gap-3">
+                  <div>
+                    <div class="d-inline-flex align-items-center gap-2 hb-px-3 hb-py-1 rounded-pill hb-bg-red-100 hb-text-red-600 hb-border hb-border-red-200 hb-text-xs hb-font-bold text-uppercase hb-tracking-wider hb-mb-3">
+                      <i data-icon="Flame" data-size="15" class="hb-text-red-500 hb-animate-pulse"></i> SỐ LƯỢNG CÓ HẠN</div>
+                    <h2 class="hb-text-3xl hb-sm-text-4xl hb-font-black hb-text-rose-950 text-uppercase hb-tracking-tight d-flex align-items-center hb-gap-3">⚡ DEAL TÂM ĐIỂM CHÁY HÀNG</h2>
+                  </div>
+                  <p class="hb-text-xs hb-sm-text-sm hb-text-slate-500 hb-max-w-sm fw-medium">Giá giảm độc quyền chỉ áp dụng trong phiên flash sale hiện tại. Đơn hàng tự động hủy nếu không kịp thanh toán!</p>
+                </div>
+                <!-- Sản phẩm tâm điểm (render bởi sale.js) -->
+                <div id="flash-highlight-grid" class="d-grid hb-grid-cols-1 hb-sm-grid-cols-2 hb-lg-grid-cols-4 gap-4"></div>
+              </div>
+            </section>
+            <!-- 5. TAB DANH MỤC -->
+            <section id="sale-products" class="py-4 hb-bg-white-80 hb-backdrop-blur-lg position-sticky hb-top-106px hb-sm-top-116px hb-lg-top-122px hb-z-30 hb-border-y hb-border-pink-100 hb-shadow-sm">
+              <div class="hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8">
+                <!-- Tab lọc danh mục (render bởi sale.js) -->
+                <div id="sale-tabs" class="d-flex align-items-center hb-gap-2 hb-sm-gap-3 overflow-x-auto py-1"></div>
+              </div>
+            </section>
+            <!-- 6. LƯỚI SẢN PHẨM SALE -->
+            <section class="hb-py-14 hb-sm-py-20 hb-bg-rose-50-50">
+              <div class="hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8 hb-max-w-7xl">
+                <div class="d-flex justify-content-between align-items-center hb-mb-8">
+                  <h3 class="hb-text-xl hb-sm-text-2xl hb-font-black hb-text-rose-950 text-uppercase hb-tracking-tight d-flex align-items-center gap-2">
+                    <i data-icon="TrendingUp" data-size="22" class="hb-text-pink-500"></i>Danh Sách Ưu Đãi Đang Áp Dụng (<span id="sale-count" style="display: contents">0</span>)</h3>
+                  <span class="hb-text-xs hb-text-pink-600 fw-semibold hb-bg-pink-100 hb-px-3 hb-py-1 rounded-pill hb-hidden hb-sm-inline">Giá đã tự động giảm</span>
+                </div>
+                <!-- Lưới sản phẩm sale (render bởi sale.js) -->
+                <div id="sale-grid" class="d-grid hb-grid-cols-2 hb-sm-grid-cols-3 hb-lg-grid-cols-4 hb-xl-grid-cols-5 hb-gap-4 hb-sm-gap-6"></div>
+              </div>
+            </section>
+          </main>
+
+        </main>
+
+        <!-- Footer (render bởi assets/js/layout.js) -->
+        <div id="site-footer"></div>
+        <!-- Nút liên hệ nổi -->
+        <div id="floating-contact"></div>
+      </div>
+    </div>
+
+    <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/data/products.js"></script>
+    <script src="assets/js/i18n-data.js"></script>
+    <script src="assets/js/icons.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/layout.js"></script>
+    <script src="assets/js/pages/sale.js"></script>
+  </body>
+</html>

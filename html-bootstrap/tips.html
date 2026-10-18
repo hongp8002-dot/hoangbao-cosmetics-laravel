@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap 5.3 + CSS riêng của shop -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Hoàng Bảo Shop - Gợi Ý & Giới Thiệu Sản Phẩm</title>
+  </head>
+  <body>
+    <!-- TRANG TIPS & GIỚI THIỆU ĐỒ (Kế bên Tra cứu đơn hàng & Liên hệ) -->
+    <div id="root">
+      <div class="d-flex flex-column min-vh-100 bg-black">
+        <!-- Header / Navbar (render bởi assets/js/layout.js) -->
+        <header id="site-header"></header>
+        <!-- Giỏ hàng trượt bên phải -->
+        <div id="cart-panel-root"></div>
+
+        <main class="flex-grow-1">
+          <div class="min-vh-100 hb-bg-gray-50 hb-text-gray-800">
+            <!-- Header Banner -->
+            <section
+              class="position-relative overflow-hidden hb-bg-white hb-border-b hb-border-gray-200 hb-py-10 hb-md-py-14"
+            >
+              <div
+                class="position-absolute top-0 end-0 hb-w-96 hb-h-96 hb-bg-rose-100 rounded-circle opacity-30 hb-blur-3xl hb-pointer-events-none"
+              ></div>
+              <div
+                class="position-absolute bottom-0 start-0 hb-w-72 hb-h-72 hb-bg-pink-100 rounded-circle opacity-30 hb-blur-2xl hb-pointer-events-none"
+              ></div>
+
+              <div
+                class="position-relative hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8 hb-max-w-6xl"
+              >
+                <!-- Breadcrumb -->
+                <nav
+                  class="hb-text-xs hb-text-gray-500 hb-mb-3 d-flex align-items-center hb-gap-1_5"
+                >
+                  <a
+                    class="hb-hover-text-rose-600 hb-transition-colors"
+                    href="index.html"
+                    >Trang chủ</a
+                  >
+                  <span>/</span>
+                  <span class="hb-text-gray-800 fw-medium"
+                    >Tips &amp; Giới thiệu đồ</span
+                  >
+                </nav>
+
+                <div
+                  class="d-flex hb-flex-col hb-md-flex-row hb-md-items-end justify-content-between hb-gap-4"
+                >
+                  <div>
+                    <div
+                      class="d-inline-flex align-items-center hb-gap-1_5 hb-px-3 hb-py-1 hb-bg-rose-50 hb-border hb-border-rose-200 hb-rounded-full hb-text-rose-600 hb-text-xs fw-semibold hb-mb-3"
+                    >
+                      <i data-icon="Sparkles" data-size="14"></i>
+                      <span>Lookbook &amp; Cẩm Nang Chọn Đồ</span>
+                    </div>
+                    <h1
+                      class="hb-text-3xl hb-md-text-4xl hb-font-bold hb-text-gray-900 hb-tracking-tight hb-mb-2"
+                    >
+                      Gợi Ý &amp; Giới Thiệu Đồ Nổi Bật
+                    </h1>
+                    <p
+                      class="hb-text-sm hb-md-text-base hb-text-gray-600 hb-mb-0 hb-max-w-2xl hb-leading-relaxed"
+                    >
+                      Tuyển chọn các món đồ được yêu thích nhất tại Hoàng Bảo
+                      Cosmetics: từ combo dưỡng da dịu nhẹ, kem chống nắng bảo
+                      vệ toàn diện, đến son môi và đồ chăm sóc cá nhân hàng
+                      ngày.
+                    </p>
+                  </div>
+                  <div class="d-flex align-items-center hb-gap-2 flex-shrink-0">
+                    <a
+                      href="products.html"
+                      class="hb-px-4 hb-py-2_5 hb-bg-rose-500 hb-hover-bg-rose-600 text-white hb-rounded-xl hb-text-xs fw-bold hb-transition-all hb-shadow-sm d-inline-flex align-items-center hb-gap-2"
+                    >
+                      <span>Xem toàn bộ sản phẩm</span>
+                      <i data-icon="BsArrowRight" data-size="14"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Main Content: Text & Image Showcases -->
+            <div
+              class="hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8 hb-py-10 hb-md-py-16 hb-max-w-6xl hb-space-y-16"
+            >
+              <!-- =================== ITEM 1: BỘ SKINCARE CƠ BẢN =================== -->
+              <section
+                class="hb-bg-white hb-border hb-border-gray-200 hb-rounded-3xl p-5 p-md-8 hb-shadow-sm"
+              >
+                <div class="row g-5 align-items-center">
+                  <div class="col-12 col-lg-6">
+                    <div
+                      class="position-relative overflow-hidden hb-rounded-2xl hb-shadow-md"
+                    >
+                      <img
+                        src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=1000&q=80&auto=format&fit=crop"
+                        alt="Bộ chăm sóc da phục hồi Cetaphil & La Roche-Posay"
+                        class="w-100 object-fit-cover hb-aspect-4-3"
+                      />
+                      <div
+                        class="position-absolute bottom-0 start-0 end-0 p-4 hb-bg-gradient-to-t hb-from-black-80 hb-to-transparent text-white"
+                      >
+                        <span
+                          class="badge hb-bg-rose-500 text-white hb-text-xs px-2_5 py-1 hb-rounded-md hb-mb-2"
+                          >Bộ sản phẩm tiêu biểu</span
+                        >
+                        <h4 class="hb-text-lg fw-bold hb-mb-1 text-white">
+                          Combo Dưỡng Ẩm &amp; Phục Hồi Da Dịu Nhẹ
+                        </h4>
+                        <p class="hb-text-xs hb-text-gray-200 hb-mb-0">
+                          Phù hợp cho cả da nhạy cảm và da sau treatment
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-lg-6">
+                    <div
+                      class="hb-text-xs fw-bold text-rose-500 text-uppercase hb-tracking-wider hb-mb-2"
+                    >
+                      Bộ đồ dưỡng da hàng ngày
+                    </div>
+                    <h2
+                      class="hb-text-2xl hb-md-text-3xl fw-bold hb-text-gray-900 hb-mb-4 hb-leading-snug"
+                    >
+                      Chu Trình 3 Bước Dưỡng Ẩm &amp; Phục Hồi Hàng Rào Bảo Vệ
+                      Da
+                    </h2>
+                    <p
+                      class="hb-text-sm hb-text-gray-600 hb-leading-relaxed hb-mb-5"
+                    >
+                      Nếu bạn đang tìm một bộ sản phẩm "chân ái" không kén da,
+                      có thể dùng quanh năm thì sự kết hợp giữa sữa rửa mặt dịu
+                      êm, serum cấp nước và kem khóa ẩm chuyên sâu sẽ là lựa
+                      chọn an toàn tuyệt đối. Bộ ba này giúp da luôn đủ nước,
+                      giảm hiện tượng bong tróc và tạo lớp nền ẩm mịn tự nhiên.
+                    </p>
+
+                    <!-- Danh sách các món trong combo -->
+                    <div class="hb-space-y-3 hb-mb-6">
+                      <div
+                        class="d-flex align-items-center justify-content-between hb-p-3 hb-bg-gray-50 hb-rounded-xl hb-border hb-border-gray-100"
+                      >
+                        <div class="d-flex align-items-center hb-gap-3">
+                          <img
+                            src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=100&q=80&auto=format&fit=crop"
+                            class="hb-w-12 hb-h-12 hb-rounded-lg object-fit-cover"
+                            alt="Sữa rửa mặt Cetaphil"
+                          />
+                          <div>
+                            <div class="fw-bold hb-text-sm hb-text-gray-900">
+                              Sữa Rửa Mặt Cetaphil Gentle Cleanser
+                            </div>
+                            <div class="hb-text-xs hb-text-gray-500">
+                              Độ pH 5.5 chuẩn dịu nhẹ, sạch sâu không khô căng
+                            </div>
+                          </div>
+                        </div>
+                        <span
+                          class="fw-bold hb-text-sm text-rose-600 flex-shrink-0"
+                          >360.000₫</span
+                        >
+                      </div>
+
+                      <div
+                        class="d-flex align-items-center justify-content-between hb-p-3 hb-bg-gray-50 hb-rounded-xl hb-border hb-border-gray-100"
+                      >
+                        <div class="d-flex align-items-center hb-gap-3">
+                          <img
+                            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=100&q=80&auto=format&fit=crop"
+                            class="hb-w-12 hb-h-12 hb-rounded-lg object-fit-cover"
+                            alt="Hũ Kem Dưỡng Cetaphil"
+                          />
+                          <div>
+                            <div class="fw-bold hb-text-sm hb-text-gray-900">
+                              Kem Dưỡng Ẩm Chuyên Sâu Cetaphil 566g
+                            </div>
+                            <div class="hb-text-xs hb-text-gray-500">
+                              Giàu dầu hạnh nhân và Vitamin B5, khóa ẩm suốt 48h
+                            </div>
+                          </div>
+                        </div>
+                        <span
+                          class="fw-bold hb-text-sm text-rose-600 flex-shrink-0"
+                          >435.000₫</span
+                        >
+                      </div>
+                    </div>
+
+                    <div class="d-flex align-items-center hb-gap-3">
+                      <a
+                        href="products.html?cat=Chăm sóc da"
+                        class="hb-px-5 hb-py-2_5 hb-bg-gray-900 hb-hover-bg-rose-600 text-white hb-rounded-xl hb-text-xs fw-bold hb-transition-colors d-inline-flex align-items-center hb-gap-2"
+                      >
+                        <i data-icon="ShoppingBag" data-size="14"></i>
+                        <span>Xem các sản phẩm chăm sóc da</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- =================== ITEM 2: KEM CHỐNG NẮNG BẢO VỆ =================== -->
+              <section
+                class="hb-bg-white hb-border hb-border-gray-200 hb-rounded-3xl p-5 p-md-8 hb-shadow-sm"
+              >
+                <div
+                  class="row g-5 align-items-center hb-flex-col-reverse hb-lg-flex-row"
+                >
+                  <div class="col-12 col-lg-6">
+                    <div
+                      class="hb-text-xs fw-bold text-amber-600 text-uppercase hb-tracking-wider hb-mb-2"
+                    >
+                      Món đồ không thể thiếu
+                    </div>
+                    <h2
+                      class="hb-text-2xl hb-md-text-3xl fw-bold hb-text-gray-900 hb-mb-4 hb-leading-snug"
+                    >
+                      Top Kem Chống Nắng Bảo Vệ Da Toàn Diện Mùa Nắng Nóng
+                    </h2>
+                    <p
+                      class="hb-text-sm hb-text-gray-600 hb-leading-relaxed hb-mb-4"
+                    >
+                      Tia UVA/UVB và ánh sáng xanh từ màn hình điện thoại là
+                      nguyên nhân chính gây lão hóa, sạm nám và đốm nâu. Việc sở
+                      hữu một tuýp kem chống nắng có màng lọc quang phổ rộng,
+                      chất kem ráo mịn không vón cục là bước đầu tư xứng đáng
+                      nhất cho làn da.
+                    </p>
+
+                    <div class="row g-3 hb-mb-6">
+                      <div class="col-12 col-sm-6">
+                        <div
+                          class="hb-p-4 hb-border hb-border-gray-200 hb-rounded-xl hb-h-full hb-bg-gray-50"
+                        >
+                          <div
+                            class="fw-bold hb-text-sm hb-text-gray-900 hb-mb-1 d-flex align-items-center hb-gap-1_5"
+                          >
+                            <i
+                              data-icon="CheckCircle2"
+                              data-size="16"
+                              class="text-rose-500"
+                            ></i>
+                            <span>Dành Cho Da Dầu Mụn</span>
+                          </div>
+                          <p class="hb-text-xs hb-text-gray-600 hb-mb-0">
+                            Chất gel hoặc sữa lỏng nhẹ, thấm nhanh trong 30
+                            giây, kiểm soát bã nhờn hiệu quả và không để lại vệt
+                            trắng bết rít.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="col-12 col-sm-6">
+                        <div
+                          class="hb-p-4 hb-border hb-border-gray-200 hb-rounded-xl hb-h-full hb-bg-gray-50"
+                        >
+                          <div
+                            class="fw-bold hb-text-sm hb-text-gray-900 hb-mb-1 d-flex align-items-center hb-gap-1_5"
+                          >
+                            <i
+                              data-icon="CheckCircle2"
+                              data-size="16"
+                              class="text-rose-500"
+                            ></i>
+                            <span>Dành Cho Da Khô &amp; Nhạy Cảm</span>
+                          </div>
+                          <p class="hb-text-xs hb-text-gray-600 hb-mb-0">
+                            Chứa thêm Ceramide, Niacinamide hoặc nước khoáng làm
+                            dịu mẩn đỏ, tạo lớp màng ẩm mượt giúp da căng khỏe
+                            tự nhiên.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="d-flex align-items-center hb-gap-3">
+                      <a
+                        href="products.html"
+                        class="hb-px-5 hb-py-2_5 hb-bg-amber-600 hb-hover-bg-amber-700 text-white hb-rounded-xl hb-text-xs fw-bold hb-transition-colors d-inline-flex align-items-center hb-gap-2"
+                      >
+                        <i data-icon="ShoppingBag" data-size="14"></i>
+                        <span>Khám phá các dòng kem chống nắng</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-lg-6">
+                    <div
+                      class="position-relative overflow-hidden hb-rounded-2xl hb-shadow-md"
+                    >
+                      <img
+                        src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=1000&q=80&auto=format&fit=crop"
+                        alt="Giới thiệu kem chống nắng chính hãng"
+                        class="w-100 object-fit-cover hb-aspect-4-3"
+                      />
+                      <div
+                        class="position-absolute top-3 end-3 badge hb-bg-black-70 text-white hb-text-xs px-3 py-1_5 hb-rounded-lg shadow"
+                      >
+                        SPF 50+ PA++++
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- =================== ITEM 3: BỘ SON & MAKEUP HÀNG NGÀY =================== -->
+              <section
+                class="hb-bg-white hb-border hb-border-gray-200 hb-rounded-3xl p-5 p-md-8 hb-shadow-sm"
+              >
+                <div class="text-center hb-max-w-2xl hb-mx-auto hb-mb-8">
+                  <div
+                    class="hb-text-xs fw-bold text-pink-600 text-uppercase hb-tracking-wider hb-mb-1"
+                  >
+                    Gợi ý đồ trang điểm xinh xắn
+                  </div>
+                  <h2
+                    class="hb-text-2xl hb-md-text-3xl fw-bold hb-text-gray-900 hb-mb-2"
+                  >
+                    Bộ Sưu Tập Son &amp; Makeup Nhẹ Nhàng Tự Nhiên
+                  </h2>
+                  <p class="hb-text-sm hb-text-gray-600 hb-mb-0">
+                    Chỉ cần 5 phút mỗi sáng với thỏi son tươi tắn và lớp dưỡng
+                    môi căng mọng để bạn luôn rạng rỡ và tràn đầy tự tin khi đi
+                    học, đi làm.
+                  </p>
+                </div>
+
+                <div class="row g-4">
+                  <!-- Cột 1 -->
+                  <div class="col-12 col-md-4">
+                    <div
+                      class="hb-border hb-border-gray-200 hb-rounded-2xl overflow-hidden hb-h-full d-flex flex-column justify-content-between hb-bg-white hb-hover-shadow-md hb-transition-all"
+                    >
+                      <div>
+                        <div class="hb-aspect-4-3 overflow-hidden">
+                          <img
+                            src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600&q=80&auto=format&fit=crop"
+                            alt="Son môi tone đỏ đất, cam cháy"
+                            class="w-100 h-100 object-fit-cover"
+                          />
+                        </div>
+                        <div class="p-4">
+                          <span
+                            class="badge hb-bg-pink-100 text-pink-700 hb-text-xs px-2_5 py-1 hb-rounded-md hb-mb-2"
+                            >Son Kem Mờ Lì</span
+                          >
+                          <h4
+                            class="hb-text-base fw-bold hb-text-gray-900 hb-mb-2"
+                          >
+                            Tone Đỏ Nâu &amp; Cam Gạch Trendy
+                          </h4>
+                          <p
+                            class="hb-text-xs hb-text-gray-600 hb-mb-0 hb-leading-relaxed"
+                          >
+                            Chất son xốp mịn, che phủ rãnh môi hoàn hảo, tôn da
+                            trắng và men răng mà không hề làm khô môi.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="px-4 pb-4">
+                        <a
+                          href="products.html?cat=Trang điểm"
+                          class="w-100 hb-py-2 hb-border hb-border-pink-300 hb-text-pink-600 hb-hover-bg-pink-50 hb-rounded-xl hb-text-xs fw-bold hb-transition-colors d-flex align-items-center justify-content-center hb-gap-1_5"
+                        >
+                          <span>Xem chi tiết son</span>
+                          <i data-icon="BsArrowRight" data-size="12"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Cột 2 -->
+                  <div class="col-12 col-md-4">
+                    <div
+                      class="hb-border hb-border-gray-200 hb-rounded-2xl overflow-hidden hb-h-full d-flex flex-column justify-content-between hb-bg-white hb-hover-shadow-md hb-transition-all"
+                    >
+                      <div>
+                        <div class="hb-aspect-4-3 overflow-hidden">
+                          <img
+                            src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600&q=80&auto=format&fit=crop"
+                            alt="Son dưỡng bóng căng mọng"
+                            class="w-100 h-100 object-fit-cover"
+                          />
+                        </div>
+                        <div class="p-4">
+                          <span
+                            class="badge hb-bg-rose-100 text-rose-700 hb-text-xs px-2_5 py-1 hb-rounded-md hb-mb-2"
+                            >Son Tint Bóng</span
+                          >
+                          <h4
+                            class="hb-text-base fw-bold hb-text-gray-900 hb-mb-2"
+                          >
+                            Hiệu Ứng Căng Mọng Mọng Nước
+                          </h4>
+                          <p
+                            class="hb-text-xs hb-text-gray-600 hb-mb-0 hb-leading-relaxed"
+                          >
+                            Lớp tint bám màu bền chặt kết hợp lớp màng bóng
+                            trong suốt tạo đôi môi căng tròn, ngậm nước chuẩn
+                            phong cách Hàn.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="px-4 pb-4">
+                        <a
+                          href="products.html?cat=Chăm sóc môi"
+                          class="w-100 hb-py-2 hb-border hb-border-rose-300 hb-text-rose-600 hb-hover-bg-rose-50 hb-rounded-xl hb-text-xs fw-bold hb-transition-colors d-flex align-items-center justify-content-center hb-gap-1_5"
+                        >
+                          <span>Xem son dưỡng &amp; tint</span>
+                          <i data-icon="BsArrowRight" data-size="12"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Cột 3 -->
+                  <div class="col-12 col-md-4">
+                    <div
+                      class="hb-border hb-border-gray-200 hb-rounded-2xl overflow-hidden hb-h-full d-flex flex-column justify-content-between hb-bg-white hb-hover-shadow-md hb-transition-all"
+                    >
+                      <div>
+                        <div class="hb-aspect-4-3 overflow-hidden">
+                          <img
+                            src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80&auto=format&fit=crop"
+                            alt="Phấn phủ kiềm dầu & cushion"
+                            class="w-100 h-100 object-fit-cover"
+                          />
+                        </div>
+                        <div class="p-4">
+                          <span
+                            class="badge hb-bg-purple-100 text-purple-700 hb-text-xs px-2_5 py-1 hb-rounded-md hb-mb-2"
+                            >Lớp Nền Mỏng Nhẹ</span
+                          >
+                          <h4
+                            class="hb-text-base fw-bold hb-text-gray-900 hb-mb-2"
+                          >
+                            Phấn Phủ &amp; Cushion Kiềm Dầu
+                          </h4>
+                          <p
+                            class="hb-text-xs hb-text-gray-600 hb-mb-0 hb-leading-relaxed"
+                          >
+                            Hạt phấn siêu mịn trong suốt giữ lớp nền lâu trôi
+                            suốt 8 tiếng, không lo đổ dầu hay xuống tone màu khi
+                            hoạt động.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="px-4 pb-4">
+                        <a
+                          href="products.html?cat=Trang điểm"
+                          class="w-100 hb-py-2 hb-border hb-border-purple-300 hb-text-purple-600 hb-hover-bg-purple-50 hb-rounded-xl hb-text-xs fw-bold hb-transition-colors d-flex align-items-center justify-content-center hb-gap-1_5"
+                        >
+                          <span>Xem sản phẩm trang điểm</span>
+                          <i data-icon="BsArrowRight" data-size="12"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- =================== ITEM 4: CHĂM SÓC TÓC & CƠ THỂ =================== -->
+              <section
+                class="hb-bg-white hb-border hb-border-gray-200 hb-rounded-3xl p-5 p-md-8 hb-shadow-sm"
+              >
+                <div class="row g-5 align-items-center">
+                  <div class="col-12 col-lg-6">
+                    <div
+                      class="position-relative overflow-hidden hb-rounded-2xl hb-shadow-md"
+                    >
+                      <img
+                        src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?w=1000&q=80&auto=format&fit=crop"
+                        alt="Đồ chăm sóc tóc và body dưỡng thể"
+                        class="w-100 object-fit-cover hb-aspect-4-3"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="col-12 col-lg-6">
+                    <div
+                      class="hb-text-xs fw-bold text-teal-600 text-uppercase hb-tracking-wider hb-mb-2"
+                    >
+                      Góc chăm sóc cơ thể
+                    </div>
+                    <h2
+                      class="hb-text-2xl hb-md-text-3xl fw-bold hb-text-gray-900 hb-mb-4 hb-leading-snug"
+                    >
+                      Combo Tóc Bồng Bềnh &amp; Làn Da Cơ Thể Mịn Màng Thơm Ngát
+                    </h2>
+                    <p
+                      class="hb-text-sm hb-text-gray-600 hb-leading-relaxed hb-mb-4"
+                    >
+                      Vẻ đẹp tự tin không chỉ ở gương mặt mà còn toát ra từ mái
+                      tóc suôn mượt và làn da cơ thể được cấp ẩm đầy đủ. Bộ sưu
+                      tập dầu gội Dove, TRESemmé cùng sữa dưỡng thể Vaseline
+                      chính hãng tại Hoàng Bảo sẽ giúp bạn thư giãn trọn vẹn sau
+                      ngày dài học tập và làm việc.
+                    </p>
+
+                    <ul
+                      class="hb-space-y-2 hb-text-sm hb-text-gray-700 hb-mb-6"
+                    >
+                      <li class="d-flex align-items-center hb-gap-2">
+                        <i
+                          data-icon="CheckCircle2"
+                          data-size="16"
+                          class="text-teal-600 flex-shrink-0"
+                        ></i>
+                        <span
+                          >Dầu gội phục hồi hư tổn, giảm gãy rụng và nuôi dưỡng
+                          chân tóc chắc khỏe.</span
+                        >
+                      </li>
+                      <li class="d-flex align-items-center hb-gap-2">
+                        <i
+                          data-icon="CheckCircle2"
+                          data-size="16"
+                          class="text-teal-600 flex-shrink-0"
+                        ></i>
+                        <span
+                          >Sữa dưỡng thể chứa Niacinamide và Glutathione dưỡng
+                          sáng da tự nhiên.</span
+                        >
+                      </li>
+                      <li class="d-flex align-items-center hb-gap-2">
+                        <i
+                          data-icon="CheckCircle2"
+                          data-size="16"
+                          class="text-teal-600 flex-shrink-0"
+                        ></i>
+                        <span
+                          >Lưu hương hoa dịu nhẹ, tạo cảm giác thơm mát suốt 24
+                          giờ.</span
+                        >
+                      </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center hb-gap-3">
+                      <a
+                        href="products.html?cat=Chăm sóc tóc"
+                        class="hb-px-5 hb-py-2_5 hb-bg-teal-700 hb-hover-bg-teal-800 text-white hb-rounded-xl hb-text-xs fw-bold hb-transition-colors d-inline-flex align-items-center hb-gap-2"
+                      >
+                        <i data-icon="ShoppingBag" data-size="14"></i>
+                        <span>Xem đồ chăm sóc tóc &amp; cơ thể</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <!-- =================== CROSS-NAVIGATION CTA =================== -->
+              <!-- Kế bên trang Tra cứu đơn hàng & Liên hệ -->
+              <section class="hb-py-6 hb-border-t hb-border-gray-200">
+                <div class="text-center hb-mb-8">
+                  <h3
+                    class="hb-text-xl hb-md-text-2xl fw-bold hb-text-gray-900 hb-mb-1"
+                  >
+                    Đồng Hành Cùng Bạn Tại Hoàng Bảo Shop
+                  </h3>
+                  <p class="hb-text-sm hb-text-gray-500">
+                    Dễ dàng tra cứu kiện hàng hoặc liên hệ trực tiếp đội ngũ
+                    chăm sóc khách hàng
+                  </p>
+                </div>
+
+                <div class="row g-4">
+                  <!-- Card Tra cứu đơn hàng -->
+                  <div class="col-12 col-md-6">
+                    <div
+                      class="hb-p-6 hb-rounded-2xl hb-border hb-border-gray-200 hb-bg-white hb-shadow-sm d-flex align-items-center justify-content-between hb-hover-shadow-md hb-hover-border-rose-300 hb-transition-all"
+                    >
+                      <div class="d-flex align-items-center hb-gap-4">
+                        <div
+                          class="hb-w-14 hb-h-14 hb-bg-rose-50 hb-rounded-2xl d-flex align-items-center justify-content-center text-rose-500 flex-shrink-0"
+                        >
+                          <i data-icon="Truck" data-size="28"></i>
+                        </div>
+                        <div>
+                          <div
+                            class="hb-text-xs fw-semibold text-rose-500 text-uppercase hb-tracking-wider hb-mb-1"
+                          >
+                            Theo dõi hành trình
+                          </div>
+                          <h4
+                            class="hb-text-lg fw-bold hb-text-gray-900 hb-mb-1"
+                          >
+                            Tra Cứu Đơn Hàng
+                          </h4>
+                          <p class="hb-text-xs hb-text-gray-500 hb-mb-0">
+                            Kiểm tra thông tin giao nhận và tình trạng gói hàng
+                            của bạn
+                          </p>
+                        </div>
+                      </div>
+                      <a
+                        href="order-tracking.html"
+                        class="hb-w-10 hb-h-10 hb-rounded-xl hb-bg-gray-100 hb-hover-bg-rose-500 hb-hover-text-white hb-text-gray-700 d-flex align-items-center justify-content-center hb-transition-colors flex-shrink-0 ms-3"
+                        title="Đến trang Tra cứu đơn hàng"
+                      >
+                        <i data-icon="BsArrowRight" data-size="18"></i>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Card Liên hệ -->
+                  <div class="col-12 col-md-6">
+                    <div
+                      class="hb-p-6 hb-rounded-2xl hb-border hb-border-gray-200 hb-bg-white hb-shadow-sm d-flex align-items-center justify-content-between hb-hover-shadow-md hb-hover-border-pink-300 hb-transition-all"
+                    >
+                      <div class="d-flex align-items-center hb-gap-4">
+                        <div
+                          class="hb-w-14 hb-h-14 hb-bg-pink-50 hb-rounded-2xl d-flex align-items-center justify-content-center text-pink-500 flex-shrink-0"
+                        >
+                          <i data-icon="Phone" data-size="28"></i>
+                        </div>
+                        <div>
+                          <div
+                            class="hb-text-xs fw-semibold text-pink-500 text-uppercase hb-tracking-wider hb-mb-1"
+                          >
+                            Tư vấn trực tiếp 1-1
+                          </div>
+                          <h4
+                            class="hb-text-lg fw-bold hb-text-gray-900 hb-mb-1"
+                          >
+                            Liên Hệ Với Chúng Tôi
+                          </h4>
+                          <p class="hb-text-xs hb-text-gray-500 hb-mb-0">
+                            Gửi lời nhắn hoặc gọi hotline để được tư vấn chọn đồ
+                            phù hợp nhất
+                          </p>
+                        </div>
+                      </div>
+                      <a
+                        href="contact.html"
+                        class="hb-w-10 hb-h-10 hb-rounded-xl hb-bg-gray-100 hb-hover-bg-pink-500 hb-hover-text-white hb-text-gray-700 d-flex align-items-center justify-content-center hb-transition-colors flex-shrink-0 ms-3"
+                        title="Đến trang Liên hệ"
+                      >
+                        <i data-icon="BsArrowRight" data-size="18"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </main>
+
+        <!-- Footer (render bởi assets/js/layout.js) -->
+        <div id="site-footer"></div>
+        <!-- Nút liên hệ nổi -->
+        <div id="floating-contact"></div>
+      </div>
+    </div>
+
+    <!-- Scripts chuẩn theo hệ thống -->
+    <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/i18n-data.js"></script>
+    <script src="assets/js/icons.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/layout.js"></script>
+    <script src="assets/js/pages/tips.js"></script>
+  </body>
+</html>

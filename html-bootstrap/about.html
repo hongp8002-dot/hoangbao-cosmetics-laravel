@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap 5.3 + CSS riêng của shop -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Hoàng Bảo Shop - E-Commerce</title>
+  </head>
+  <body>
+    <!-- VỀ CHÚNG TÔI -->
+    <div id="root">
+      <div class="d-flex flex-column min-vh-100 bg-black">
+        <!-- Header / Navbar (render bởi assets/js/layout.js) -->
+        <header id="site-header"></header>
+        <!-- Giỏ hàng trượt bên phải -->
+        <div id="cart-panel-root"></div>
+
+        <main class="flex-grow-1">
+          <main class="hb-bg-gray-50 hb-text-gray-900">
+            <!-- ====== HERO ====== -->
+            <section class="position-relative d-flex align-items-center justify-content-center text-center w-100 hb-min-h-300px hb-h-40vh overflow-hidden">
+              <div class="position-absolute hb-inset-0 hb-bg-center hb-bg-cover hb-bg-no-repeat" style="background-image: url('assets/img/about-hero.jpg');"></div>
+              <div class="position-absolute hb-inset-0 hb-bg-black-60 z-1"></div>
+              <div class="position-relative hb-z-10 hb-container mx-auto px-3">
+                <h1 class="hb-text-4xl hb-md-text-5xl hb-lg-text-6xl hb-font-extrabold text-uppercase hb-mb-4 text-white hb-tracking-2px">Về Chúng Tôi</h1>
+                <p class="hb-text-lg hb-md-text-xl hb-text-gray-200 hb-tracking-1px hb-opacity-90 hb-font-light">Định hình phong cách đường phố Việt</p>
+              </div>
+            </section>
+            <section class="hb-py-16 hb-md-py-24">
+              <div class="hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8">
+                <div class="d-flex hb-flex-col hb-md-flex-row align-items-center hb-gap-10 hb-md-gap-16 hb-mb-20">
+                  <div class="hb-md-w-1-2 hb-w-full overflow-hidden hb-rounded-2xl hb-shadow-xl hb-group">
+                    <video autoplay loop muted playsinline class="w-100 hb-aspect-4-5 object-fit-cover" poster="assets/img/about-story.jpg">
+                      <source src="assets/video/About/video4.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="hb-md-w-1-2 hb-md-pl-6">
+                    <h2 class="hb-text-3xl hb-md-text-4xl hb-font-extrabold hb-mb-6 hb-text-gray-900 text-uppercase hb-tracking-wide">Câu Chuyện Của <br class="hb-hidden hb-md-block"> SHOP THỜI TRANG HOÀNG BẢO</h2>
+                    <div class="hb-w-16 hb-h-1 hb-bg-gray-900 hb-mb-6"></div>
+                    <p class="hb-text-gray-600 hb-leading-loose hb-mb-5 hb-text-lg fst-italic">Khởi nguồn từ những con phố tĩnh lặng nhưng đầy ngầm sóng của nhịp sống đô thị, SHOP THỜI TRANG HOÀNG BẢO ra đời không chỉ là một thương hiệu thời trang, mà là tiếng nói của một thế hệ mới. Chúng tôi chọn sự tối giản làm ngôn ngữ, chọn bóng tối làm nền để làm nổi bật cái tôi riêng biệt.</p>
+                    <p class="hb-text-gray-600 hb-leading-loose hb-text-lg fst-italic">Streetwear với chúng tôi không phải là sự hầm hố dư thừa, mà là sự tinh tế trong từng đường cắt, sự chăm chút trong từng chất liệu, để mỗi cá nhân khi khoác lên mình đều cảm nhận được sự tự do và bản lĩnh.</p>
+                  </div>
+                </div>
+                <div class="d-flex hb-flex-col-reverse hb-md-flex-row align-items-center hb-gap-10 hb-md-gap-16">
+                  <div class="hb-md-w-1-2 hb-md-pr-6 hb-mt-10 hb-md-mt-0">
+                    <h2 class="hb-text-3xl hb-md-text-4xl hb-font-extrabold hb-mb-6 hb-text-gray-900 text-uppercase hb-tracking-wide">Tầm Nhìn &amp; Phong Cách</h2>
+                    <div class="hb-w-16 hb-h-1 hb-bg-gray-900 hb-mb-6"></div>
+                    <p class="hb-text-gray-600 hb-leading-loose hb-mb-5 hb-text-lg fst-italic">Mang âm hưởng của phong cách Dark Mode hiện đại, SHOP THỜI TRANG HOÀNG BẢO hướng đến sự sang trọng ngầm (quiet luxury) trong thời trang đường phố. Sự phối hợp giữa sắc đen quyền lực và các gam màu trung tính tạo nên một tủ đồ không bao giờ lỗi mốt, sắc bén và đầy khí chất.</p>
+                    <p class="hb-text-gray-600 hb-leading-loose hb-text-lg fst-italic">Hành trình của chúng tôi là định hình lại chuẩn mực của phong cách đường phố Việt – nơi sự tối giản gặp gỡ sự nổi loạn, nơi mỗi sản phẩm là một tác phẩm nguyên bản.</p>
+                  </div>
+                  <div class="hb-md-w-1-2 hb-w-full overflow-hidden hb-rounded-2xl hb-shadow-xl hb-group">
+                    <video autoplay loop muted playsinline class="w-100 hb-aspect-4-5 object-fit-cover" poster="assets/img/about-story.jpg">
+                      <source src="assets/video/About/video5.mp4" type="video/mp4">
+                    </video>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="hb-py-20 hb-bg-white">
+              <div class="hb-container mx-auto hb-px-4 hb-sm-px-6 hb-lg-px-8">
+                <div class="text-center hb-mb-12">
+                  <h2 class="hb-text-3xl hb-md-text-4xl hb-font-extrabold hb-text-gray-900 text-uppercase hb-tracking-wider">Giá Trị Cốt Lõi</h2>
+                  <div class="hb-mx-auto hb-bg-gray-900 hb-mt-6 hb-w-20 hb-h-1"></div>
+                </div>
+                <div class="hb-max-w-3xl mx-auto text-center position-relative hb-px-8">
+                  <span class="position-absolute top-0 start-0 hb-text-8xl hb-text-gray-200 opacity-75 hb-transform hb--translate-x-4 hb--translate-y-6">“</span>
+                  <p class="position-relative hb-text-xl hb-md-text-2xl hb-text-gray-600 hb-leading-relaxed fst-italic">Tại SHOP THỜI TRANG HOÀNG BẢO, mỗi thiết kế không chỉ là quần áo, mà là một tuyên ngôn. Chúng tôi dệt nên những câu chuyện từ<span class="fw-semibold hb-text-gray-800 hb-mx-1_5">Chất Lượng</span>thượng hạng, thôi thúc bởi ngọn lửa<span class="fw-semibold hb-text-gray-800 hb-mx-1_5">Đột Phá</span>không ngừng, và bước đi với cam kết về sự<span class="fw-semibold hb-text-gray-800 hb-mx-1_5">Bền Vững</span>— để mỗi lựa chọn của bạn không chỉ đẹp, mà còn là một giá trị gửi gắm cho tương lai.</p>
+                  <span class="position-absolute bottom-0 end-0 hb-text-8xl hb-text-gray-200 opacity-75 hb-transform hb-translate-x-4 hb-translate-y-6">”</span>
+                </div>
+              </div>
+            </section>
+          </main>
+
+        </main>
+
+        <!-- Footer (render bởi assets/js/layout.js) -->
+        <div id="site-footer"></div>
+        <!-- Nút liên hệ nổi -->
+        <div id="floating-contact"></div>
+      </div>
+    </div>
+
+    <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/i18n-data.js"></script>
+    <script src="assets/js/icons.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/layout.js"></script>
+    <script src="assets/js/pages/about.js"></script>
+  </body>
+</html>

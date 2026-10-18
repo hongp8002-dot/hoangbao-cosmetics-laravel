@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap 5.3 + CSS riêng của shop -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Hoàng Bảo Shop - E-Commerce</title>
+  </head>
+  <body>
+    <!-- ĐĂNG NHẬP -->
+    <div id="root">
+      <div class="d-flex flex-column vh-100 overflow-hidden hb-bg-white">
+        <main class="flex-grow-1 h-100 overflow-hidden">
+          <div class="d-flex vh-100 w-100 overflow-hidden hb-bg-white">
+            <!-- Nửa trái: ảnh banner -->
+            <div class="hb-hidden hb-lg-block hb-lg-w-1-2 position-relative h-100 overflow-hidden hb-bg-rose-50">
+              <img alt="Beauty Banner" class="w-100 h-100 object-fit-cover" src="assets/img/biaLogin.jpg">
+            </div>
+            <!-- Nửa phải: form -->
+            <div class="hb-w-full hb-lg-w-1-2 d-flex align-items-center justify-content-center position-relative hb-py-6 hb-px-6 hb-sm-px-10 overflow-hidden h-100">
+              <a class="position-absolute hb-top-6 hb-right-6 hb-text-gray-400 hb-hover-text-rose-600 hb-transition-colors" href="index.html">
+                <i data-icon="X" data-size="28"></i>
+              </a>
+              <div class="w-100 hb-max-w-md hb-my-auto">
+                <h2 class="hb-text-2xl hb-sm-text-3xl fw-bold hb-text-gray-900 text-uppercase hb-mb-4">Đăng Nhập</h2>
+
+                <!-- Khối tài khoản mẫu dùng thử (2 Roles: Customer & Admin) -->
+                <div class="hb-p-4 hb-bg-rose-50-60 hb-border hb-border-rose-200 hb-rounded-2xl hb-mb-6">
+                  <div class="d-flex align-items-center justify-content-between hb-mb-2">
+                    <span class="hb-text-xs fw-bold text-rose-600 text-uppercase d-flex align-items-center hb-gap-1_5">
+                      <i data-icon="Sparkles" data-size="14"></i>
+                      <span>Tài khoản mẫu thử nghiệm (2 Roles)</span>
+                    </span>
+                  </div>
+
+                  <!-- 1. Customer -->
+                  <div class="p-2 bg-white border border-rose-100 rounded-3 mb-2">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                      <strong class="hb-text-xs text-dark">1. Role Khách Hàng (Customer):</strong>
+                      <button type="button" id="btn-fill-demo" class="hb-text-xs fw-bold text-rose-600 bg-transparent border-0 p-0 text-decoration-underline hb-cursor-pointer">Điền</button>
+                    </div>
+                    <div class="hb-text-xs text-secondary mb-2">
+                      <code>0359490221</code> / MK: <code>123456</code>
+                    </div>
+                    <button type="button" id="btn-quick-login" class="w-100 py-1 btn btn-sm btn-outline-danger rounded-2 hb-text-xs fw-semibold">
+                      Đăng Nhập Khách Hàng (Vào Profile)
+                    </button>
+                  </div>
+
+                  <!-- 2. Admin -->
+                  <div class="p-2 bg-white border border-dark-subtle rounded-3">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                      <strong class="hb-text-xs text-dark">2. Role Quản Trị Viên (Admin):</strong>
+                      <button type="button" id="btn-fill-admin" class="hb-text-xs fw-bold text-dark bg-transparent border-0 p-0 text-decoration-underline hb-cursor-pointer">Điền</button>
+                    </div>
+                    <div class="hb-text-xs text-secondary mb-2">
+                      <code>admin</code> / MK: <code>admin123</code>
+                    </div>
+                    <button type="button" id="btn-quick-admin-login" class="w-100 py-1 btn btn-sm btn-dark rounded-2 hb-text-xs fw-semibold">
+                      Đăng Nhập Quản Trị Viên (Vào Admin)
+                    </button>
+                  </div>
+                </div>
+
+                <form id="login-form" class="hb-space-y-6">
+                  <div class="position-relative">
+                    <input id="login-email" class="hb-peer w-100 bg-transparent hb-border-0 hb-border-b hb-border-gray-300 hb-text-gray-900 hb-focus-outline-none hb-focus-border-rose-500 hb-focus-ring-0 hb-placeholder-transparent py-2 hb-transition-colors" placeholder="Số điện thoại / Email" required type="text" name="email">
+                    <label for="login-email" class="position-absolute hb-left-0 hb--top-3_5 hb-text-gray-500 hb-text-sm hb-transition-all hb-peer-placeholder-shown-text-base hb-peer-placeholder-shown-top-2 hb-peer-focus-top-3_5 hb-peer-focus-text-sm hb-peer-focus-text-rose-600">Số điện thoại / Email</label>
+                  </div>
+                  <div class="position-relative">
+                    <input id="login-password" class="hb-peer w-100 bg-transparent hb-border-0 hb-border-b hb-border-gray-300 hb-text-gray-900 hb-focus-outline-none hb-focus-border-rose-500 hb-focus-ring-0 hb-placeholder-transparent py-2 hb-transition-colors" placeholder="Mật khẩu" required type="password" name="password">
+                    <label for="login-password" class="position-absolute hb-left-0 hb--top-3_5 hb-text-gray-500 hb-text-sm hb-transition-all hb-peer-placeholder-shown-text-base hb-peer-placeholder-shown-top-2 hb-peer-focus-top-3_5 hb-peer-focus-text-sm hb-peer-focus-text-rose-600">Mật khẩu</label>
+                  </div>
+                  <div class="text-end">
+                    <a class="hb-text-sm hb-text-gray-500 hb-hover-text-rose-600 hb-transition-colors" href="forgot-password.html">Quên mật khẩu?</a>
+                  </div>
+                  <button type="submit" class="w-100 hb-bg-rose-500 hb-hover-bg-rose-600 hb-disabled-bg-rose-300 text-white hb-font-bold hb-py-3 text-uppercase hb-tracking-wider hb-transition-colors hb-cursor-pointer d-flex align-items-center justify-content-center gap-2">Đăng Nhập</button>
+                  <div class="text-center hb-mt-6 hb-text-sm hb-text-gray-500">Chưa có tài khoản? <a class="hb-text-rose-500 fw-semibold hb-hover-text-rose-700 hb-transition-colors hb-ml-1" href="register.html">Đăng ký ngay</a>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+        </main>
+      </div>
+    </div>
+
+    <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/i18n-data.js"></script>
+    <script src="assets/js/icons.js"></script>
+    <script src="assets/js/common.js"></script>
+    <script src="assets/js/layout.js"></script>
+    <script src="assets/js/pages/auth.js"></script>
+  </body>
+</html>
