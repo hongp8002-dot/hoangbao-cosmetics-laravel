@@ -13,4 +13,10 @@ class Brand extends Model
     {
         return $this->hasMany(Product::class);
     }
+
+    // Accessor: $brand->logo  -> URL ảnh logo đầy đủ (dùng chung hàm của Product)
+    public function getLogoAttribute(): ?string
+    {
+        return $this->logo_url ? Product::imageUrl($this->logo_url) : null;
+    }
 }
